@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Conexão Espacial da Copa</title>
+
+    <link rel="stylesheet"
+          href="style.css">
+
+</head>
+
+<body>
+
+<!--======================================================
+HEADER
+=======================================================-->
+
+<header>
+
+    <div class="logo">
+
+        <span>⚽</span>
+
+        <h1>Conexão Espacial</h1>
+
+    </div>
+
+    <nav>
+
+        <a href="#inicio">Início</a>
+
+        <a href="#simulacao">Simulação</a>
+
+        <a href="#matematica">Matemática</a>
+
+        <a href="#curiosidades">Curiosidades</a>
+
+        <a href="#desafio">Desafio</a>
+
+    </nav>
+
+</header>
+
+
+<!--======================================================
+TELA INICIAL
+=======================================================-->
+
+<section id="inicio">
+
+    <div class="fundoEstrelas"></div>
+
+    <div class="tituloPrincipal">
+
+        <h2>
+
+            Por que o seu vizinho comemora
+
+            <span>GOOOOOOOL!!</span>
+
+            antes de você?
+
+        </h2>
+
+        <p>
+
+            Descubra como um sinal viaja
+            milhares de quilômetros pelo espaço
+            até chegar à televisão da sua casa.
+
+        </p>
+
+        <button onclick="irSimulacao()">
+
+            Iniciar Simulação
+
+        </button>
+
+    </div>
+
+</section>
+
+
+
+<!--======================================================
+SIMULAÇÃO
+=======================================================-->
+
+<section id="simulacao">
+
+<h2>
+
+Simulação da Transmissão
+
+</h2>
+
+<p>
+
+Digite uma mensagem e acompanhe
+o caminho do sinal.
+
+</p>
+
+
+<div class="controle">
+
+<input
+
+type="text"
+
+id="mensagem"
+
+placeholder="Ex.: GOOOOOOOOL!!"
+
+maxlength="40">
+
+<button onclick="enviarMensagem()">
+
+Enviar
+
+</button>
+
+</div>
+
+
+
+<div class="universo">
+
+    <div id="terra">🌍</div>
+
+    <div id="satelite">
+        🛰️
+        <p>Satélite Geoestacionário</p>
+    </div>
+
+    <div id="estadio">
+        <div class="iconeLocal">🏟️</div>
+        <h3>Estádio</h3>
+    </div>
+
+    <div id="casa">
+        <div class="iconeLocal">🏠</div>
+        <h3>Sua Casa</h3>
+    </div>
+
+    <div id="sinal"></div>
+
+    <div id="feixeSubida"></div>
+
+    <div id="feixeDescida"></div>
+
+    <div id="mensagemViajando">
+        <div class="pacote">
+            📦
+            <span id="textoPacote"></span>
+        </div>
+    </div>
+
+</div>
+              
+        <!--==========================================
+        PAINEL LATERAL
+        ===========================================-->
+
+        <aside class="painel">
+
+            <h2>
+
+                Central da Transmissão
+
+            </h2>
+
+            <div class="info">
+
+                <span>Status</span>
+
+                <strong id="status">
+
+                    Aguardando...
+
+                </strong>
+
+            </div>
+
+            <div class="info">
+
+                <span>Tempo</span>
+
+                <strong id="tempo">
+
+                    0,00 s
+
+                </strong>
+
+            </div>
+
+            <div class="info">
+
+                <span>Distância</span>
+
+                <strong id="distancia">
+
+                    0 km
+
+                </strong>
+
+            </div>
+
+            <div class="info">
+
+                <span>Velocidade</span>
+
+                <strong>
+
+                    300.000 km/s
+
+                </strong>
+
+            </div>
+
+            <div class="barra">
+
+                <div id="progresso"></div>
+
+            </div>
+
+            <div class="etapas">
+
+                <div id="e1">
+
+                    📡 Captando imagem
+
+                </div>
+
+                <div id="e2">
+
+                    🛰️ Enviando ao satélite
+
+                </div>
+
+                <div id="e3">
+
+                    🛰️ Retransmitindo
+
+                </div>
+
+                <div id="e4">
+
+                    📺 Chegando à TV
+
+                </div>
+
+            </div>
+
+        </aside>
+
+
+    <!--==========================================
+    RESULTADO
+    ===========================================-->
+
+    <div class="resultado">
+
+        <h3>
+
+            Mensagem Recebida
+
+        </h3>
+
+        <div id="mensagemRecebida">
+
+            ...
+
+        </div>
+
+    </div>
+
+</section>
+<!--======================================================
+COMO FUNCIONA
+=======================================================-->
+
+<section id="comoFunciona">
+
+    <h2>Como a transmissão acontece?</h2>
+
+    <div class="linhaTempo">
+
+        <div class="passo">
+
+            <div class="circulo">🏟️</div>
+
+            <h3>1. Estádio</h3>
+
+            <p>
+
+                As câmeras filmam o jogo e enviam
+                o sinal para uma antena de transmissão.
+
+            </p>
+
+        </div>
+
+        <div class="seta">
+
+            ➜
+
+        </div>
+
+        <div class="passo">
+
+            <div class="circulo">
+
+                🛰️
+
+            </div>
+
+            <h3>2. Satélite</h3>
+
+            <p>
+
+                O sinal sobe aproximadamente
+                35.786 km até um satélite
+                geoestacionário.
+
+            </p>
+
+        </div>
+
+        <div class="seta">
+
+            ➜
+
+        </div>
+
+        <div class="passo">
+
+            <div class="circulo">
+
+                🌍
+
+            </div>
+
+            <h3>3. Terra</h3>
+
+            <p>
+
+                O satélite retransmite o sinal
+                para uma estação terrestre.
+
+            </p>
+
+        </div>
+
+        <div class="seta">
+
+            ➜
+
+        </div>
+
+        <div class="passo">
+
+            <div class="circulo">
+
+                🏠
+
+            </div>
+
+            <h3>4. Sua Casa</h3>
+
+            <p>
+
+                O sinal chega até sua televisão
+                para que você assista ao jogo.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--======================================================
+MATEMÁTICA
+=======================================================-->
+
+<section id="matematica">
+
+    <h2>
+
+        A Matemática do Delay
+
+    </h2>
+
+    <div class="formula">
+
+        <h1>
+
+            t = 2d / c
+
+        </h1>
+
+        <div class="explicacaoFormula">
+
+            <p>
+
+                <strong>t</strong> = tempo da viagem do sinal
+
+            </p>
+
+            <p>
+
+                <strong>d</strong> = distância até o satélite
+
+            </p>
+
+            <p>
+
+                <strong>c</strong> = velocidade da luz
+
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="calculo">
+
+        <h3>
+
+            Exemplo
+
+        </h3>
+
+        <p>
+
+            Distância até o satélite:
+
+            <strong>
+
+                35.786 km
+
+            </strong>
+
+        </p>
+
+        <p>
+
+            Ida + Volta:
+
+            <strong>
+
+                71.572 km
+
+            </strong>
+
+        </p>
+
+        <p>
+
+            Velocidade da luz:
+
+            <strong>
+
+                300.000 km/s
+
+            </strong>
+
+        </p>
+
+        <hr>
+
+        <h2>
+
+            Tempo aproximado
+
+        </h2>
+
+        <div class="resultadoFormula">
+
+            ≈ 0,24 segundos
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--======================================================
+CURIOSIDADES
+=======================================================-->
+
+<section id="curiosidades">
+
+    <h2>
+
+        Curiosidades
+
+    </h2>
+
+    <div class="cards">
+
+        <article class="card">
+
+            <h3>
+
+                🛰️ Satélite Geoestacionário
+
+            </h3>
+
+            <p>
+
+                Ele gira na mesma velocidade da Terra,
+                parecendo permanecer parado sobre um
+                mesmo ponto do planeta.
+
+            </p>
+
+        </article>
+
+        <article class="card">
+
+            <h3>
+
+                ⚡ Velocidade da Luz
+
+            </h3>
+
+            <p>
+
+                As ondas eletromagnéticas viajam
+                aproximadamente a
+
+                <strong>
+
+                    300.000 km/s.
+
+                </strong>
+
+            </p>
+
+        </article>
+
+        <article class="card">
+
+            <h3>
+
+                📺 Delay
+
+            </h3>
+
+            <p>
+
+                O maior atraso da TV moderna não é
+                causado pela viagem até o satélite,
+                mas pelo processamento e distribuição
+                do vídeo.
+
+            </p>
+
+        </article>
+
+    </div>
+
+</section>
+<!--======================================================
+DESAFIO DOS 0,24 s
+=======================================================-->
+
+<section id="desafio">
+
+    <h2>Desafio dos 0,24 segundos</h2>
+
+    <p>
+
+        Você consegue parar o cronômetro exatamente
+        em <strong>0,24 segundos</strong>?
+
+    </p>
+
+    <div class="desafioBox">
+
+        <div id="visorCronometro">
+
+            0.00 s
+
+        </div>
+
+        <div class="botoesDesafio">
+
+            <button id="btnIniciar">
+
+                ▶ Iniciar
+
+            </button>
+
+            <button id="btnParar">
+
+                ■ Parar
+
+            </button>
+
+        </div>
+
+        <h3 id="resultadoDesafio">
+
+            Clique em iniciar.
+
+        </h3>
+
+    </div>
+
+</section>
+
+<!--======================================================
+VOCÊ SABIA?
+=======================================================-->
+
+<section id="sabia">
+
+    <h2>Você Sabia?</h2>
+
+    <div class="caixaSabia">
+
+        <h3>📡 A viagem do sinal é muito rápida!</h3>
+
+        <p>
+
+            O sinal percorre aproximadamente
+
+            <strong>72.000 km</strong>
+
+            entre a subida até o satélite
+            e o retorno para a Terra.
+
+        </p>
+
+        <p>
+
+            Essa viagem leva apenas
+
+            <strong>0,24 segundos.</strong>
+
+        </p>
+
+        <p>
+
+            O atraso maior percebido nas transmissões
+            esportivas normalmente acontece porque o
+            vídeo precisa ser processado, comprimido
+            e distribuído antes de chegar à televisão.
+
+        </p>
+
+    </div>
+
+</section>
+
+<!--======================================================
+RODAPÉ
+=======================================================-->
+
+<footer>
+
+    <h3>
+
+        Conexão Espacial da Copa ⚽🛰️
+
+    </h3>
+
+    <p>
+
+        Projeto desenvolvido para demonstrar como
+        ocorre a transmissão de um jogo utilizando
+        satélites geoestacionários.
+
+    </p>
+
+    <hr>
+
+    <p>
+
+        Desenvolvido para apresentação escolar.
+
+    </p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

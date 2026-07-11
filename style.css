@@ -1,0 +1,2132 @@
+/*=====================================================
+RESET
+=====================================================*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+
+    scroll-behavior: smooth;
+
+}
+
+body {
+
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+    background: #06142c;
+
+    color: white;
+
+    overflow-x: hidden;
+
+}
+
+/*=====================================================
+FUNDO
+=====================================================*/
+body {
+
+    background:
+        radial-gradient(circle at 50% 10%, #243b6b 0%, #0a1633 25%, #040812 60%, #000000 100%);
+
+    background-attachment: fixed;
+
+}
+
+/*=====================================================
+ESTRELAS
+=====================================================*/
+
+.fundoEstrelas{
+
+    position:absolute;
+
+    inset:0;
+
+    background-image:
+
+    radial-gradient(circle,#ffffff 1px,transparent 1.5px),
+
+    radial-gradient(circle,#9ddcff 1px,transparent 1.5px),
+
+    radial-gradient(circle,#ffe082 1px,transparent 1.5px);
+
+    background-size:
+
+    90px 90px,
+
+    170px 170px,
+
+    250px 250px;
+
+    opacity:.55;
+
+    animation:piscando 8s infinite;
+
+}
+
+@keyframes piscando {
+
+    0% {
+
+        opacity: .10;
+
+    }
+
+    50% {
+
+        opacity: .25;
+
+    }
+
+    100% {
+
+        opacity: .10;
+
+    }
+
+}
+
+/*=====================================================
+HEADER
+=====================================================*/
+
+header {
+
+    position: fixed;
+
+    top: 0;
+
+    left: 0;
+
+    width: 100%;
+
+    height: 75px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 0 60px;
+
+    background: rgba(0, 0, 0, .45);
+
+    backdrop-filter: blur(12px);
+
+    z-index: 999;
+
+}
+
+.logo {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+}
+
+.logo span {
+
+    font-size: 38px;
+
+}
+
+.logo h1 {
+
+    font-size: 28px;
+
+    color: #5fd0ff;
+
+}
+
+nav {
+
+    display: flex;
+
+    gap: 30px;
+
+}
+
+nav a {
+
+    text-decoration: none;
+
+    color: white;
+
+    transition: .3s;
+
+    font-weight: 600;
+
+}
+
+nav a:hover {
+
+    color: #5fd0ff;
+
+}
+
+/*=====================================================
+SEÇÕES
+=====================================================*/
+
+section {
+
+    min-height: 100vh;
+
+    padding:
+
+        120px 8% 80px;
+
+}
+
+/*=====================================================
+TELA INICIAL
+=====================================================*/
+
+#inicio {
+
+    position: relative;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+}
+
+.tituloPrincipal {
+
+    position: relative;
+
+    z-index: 2;
+
+    max-width: 900px;
+
+}
+
+.tituloPrincipal h2 {
+
+    font-size: 58px;
+
+    line-height: 1.2;
+
+    margin-bottom: 30px;
+
+}
+
+.tituloPrincipal span {
+
+    color: #ffd93d;
+
+}
+
+.tituloPrincipal p {
+
+    font-size: 23px;
+
+    color: #ddd;
+
+    margin-bottom: 40px;
+
+}
+
+.tituloPrincipal button {
+
+    background: #00b7ff;
+
+    color: white;
+
+    border: none;
+
+    padding:
+
+        18px 45px;
+
+    border-radius: 50px;
+
+    cursor: pointer;
+
+    font-size: 20px;
+
+    transition: .4s;
+
+}
+
+.tituloPrincipal button:hover {
+
+    transform: scale(1.08);
+
+    background: #0099ff;
+
+    box-shadow:
+
+        0 0 30px #00b7ff;
+
+}
+
+/*=====================================================
+TÍTULOS
+=====================================================*/
+
+section h2 {
+
+    font-size: 42px;
+
+    text-align: center;
+
+    margin-bottom: 20px;
+
+    color: #5fd0ff;
+
+}
+
+section>p {
+
+    text-align: center;
+
+    margin-bottom: 40px;
+
+    color: #ccc;
+
+    font-size: 20px;
+
+}
+
+/*=====================================================
+ÁREA DA SIMULAÇÃO
+=====================================================*/
+
+.controle {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 20px;
+
+    margin-bottom: 40px;
+
+    flex-wrap: wrap;
+
+}
+
+.controle input {
+
+    width: 420px;
+
+    max-width: 90%;
+
+    padding: 16px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    font-size: 18px;
+
+    outline: none;
+
+}
+
+.controle button {
+
+    padding: 16px 35px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background: #00b7ff;
+
+    color: white;
+
+    font-size: 18px;
+
+    cursor: pointer;
+
+    transition: .3s;
+
+}
+
+.controle button:hover {
+
+    background: #008cff;
+
+    transform: scale(1.05);
+
+}
+
+
+/*=====================================================
+UNIVERSO
+=====================================================*/
+
+.universo {
+
+    width: 100%;
+
+    height: 700px;
+
+    margin-top: 40px;
+
+    background: radial-gradient(circle at center, #0f2c57 0%, #08152d 40%, #02050d 100%);
+
+    border-radius: 25px;
+
+    position: relative;
+
+    overflow: hidden;
+
+    box-shadow:
+
+        0 0 35px rgba(0, 180, 255, .30);
+
+}
+
+
+/*=====================================================
+TERRA
+=====================================================*/
+
+#terra {
+
+    position: absolute;
+
+    left: 50%;
+
+    top: 58%;
+
+    transform: translate(-50%, -50%);
+
+    font-size: 130px;
+
+    animation: girarTerra 25s linear infinite;
+
+}
+
+@keyframes girarTerra {
+
+    from {
+
+        transform: translate(-50%, -50%) rotate(0deg);
+
+    }
+
+    to {
+
+        transform: translate(-50%, -50%) rotate(360deg);
+
+    }
+
+}
+
+
+/*=====================================================
+SATÉLITE
+=====================================================*/
+
+#satelite {
+
+    position: absolute;
+
+    top: 60px;
+
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    text-align: center;
+
+    font-size: 70px;
+
+    animation: flutuar 3s ease-in-out infinite;
+
+}
+
+#satelite p {
+
+    margin-top: 10px;
+
+    font-size: 18px;
+
+    color: #ddd;
+
+}
+
+@keyframes flutuar {
+
+    0% {
+
+        transform: translateX(-50%) translateY(0px);
+
+    }
+
+    50% {
+
+        transform: translateX(-50%) translateY(-10px);
+
+    }
+
+    100% {
+
+        transform: translateX(-50%) translateY(0px);
+
+    }
+
+}
+
+
+/*=====================================================
+ESTÁDIO
+=====================================================*/
+
+#estadio{
+
+    position:absolute;
+
+    left:70px;
+
+    bottom:70px;
+
+    width:180px;
+
+    padding:20px;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(12px);
+
+    border-radius:20px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:10px;
+
+    text-align:center;
+
+}
+
+/*=====================================================
+CASA
+=====================================================*/
+
+#casa{
+
+    position:absolute;
+
+    right:70px;
+
+    bottom:70px;
+
+    width:180px;
+
+    padding:20px;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(12px);
+
+    border-radius:20px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:10px;
+
+    text-align:center;
+
+}
+
+/*=====================================================
+ÍCONE E TEXTO
+=====================================================*/
+
+.iconeLocal{
+
+    font-size:60px;
+
+}
+
+#estadio h3,
+#casa h3{
+
+    margin:0;
+
+    font-size:22px;
+
+    color:white;
+
+}
+
+
+
+/*=====================================================
+PAINEL
+=====================================================*/
+
+.painel {
+
+    margin-top: 35px;
+
+    background: rgba(255, 255, 255, .08);
+
+    backdrop-filter: blur(15px);
+
+    border-radius: 20px;
+
+    padding: 30px;
+
+    box-shadow:
+
+        0 0 25px rgba(0, 180, 255, .25);
+
+}
+
+.info {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    margin: 18px 0;
+
+    font-size: 20px;
+
+}
+
+.barra {
+
+    width: 100%;
+
+    height: 18px;
+
+    background: #16345d;
+
+    border-radius: 50px;
+
+    overflow: hidden;
+
+    margin: 25px 0;
+
+}
+
+#progresso {
+
+    width: 0;
+
+    height: 100%;
+
+    background: linear-gradient(90deg, #00d4ff, #3cff74);
+
+    transition: .3s;
+
+}
+
+.etapas {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 12px;
+
+}
+
+.etapas div {
+
+    background: #16345d;
+
+    padding: 12px;
+
+    border-radius: 12px;
+
+}
+
+/*=====================================================
+SINAL E FEIXES
+=====================================================*/
+
+#sinal {
+
+    position: absolute;
+
+    width: 18px;
+
+    height: 18px;
+
+    border-radius: 50%;
+
+    background: #00ffff;
+
+    box-shadow:
+        0 0 10px #00ffff,
+        0 0 25px #00ffff,
+        0 0 40px #00ffff;
+
+    display: none;
+
+    z-index: 15;
+
+}
+
+#feixeSubida,
+#feixeDescida {
+
+    position: absolute;
+
+    height: 4px;
+
+    background: linear-gradient(90deg,
+            transparent,
+            #00ffff,
+            transparent);
+
+    opacity: .6;
+
+    display: none;
+
+    z-index: 5;
+
+}
+
+/*=====================================================
+PACOTE DE DADOS
+=====================================================*/
+
+#mensagemViajando {
+
+    position: absolute;
+
+    display: none;
+
+    z-index: 20;
+
+}
+
+.pacote {
+
+    background: #0d274d;
+
+    border: 2px solid #00d4ff;
+
+    border-radius: 12px;
+
+    padding: 8px 15px;
+
+    color: white;
+
+    font-weight: bold;
+
+    box-shadow:
+        0 0 15px rgba(0, 212, 255, .5);
+
+    animation: pulsarPacote 1s infinite;
+
+}
+
+.pacote span {
+
+    margin-left: 8px;
+
+}
+
+@keyframes pulsarPacote {
+
+    0% {
+
+        transform: scale(1);
+
+    }
+
+    50% {
+
+        transform: scale(1.08);
+
+    }
+
+    100% {
+
+        transform: scale(1);
+
+    }
+
+}
+
+/*=====================================================
+RESULTADO
+=====================================================*/
+
+.resultado {
+
+    margin-top: 40px;
+
+    padding: 25px;
+
+    background: rgba(255, 255, 255, .08);
+
+    backdrop-filter: blur(10px);
+
+    border-radius: 18px;
+
+    text-align: center;
+
+}
+
+#mensagemRecebida {
+
+    margin-top: 20px;
+
+    font-size: 28px;
+
+    font-weight: bold;
+
+    color: #ffd93d;
+
+    min-height: 40px;
+
+}
+
+/*=====================================================
+LINHA DO TEMPO
+=====================================================*/
+
+.linhaTempo {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: flex-start;
+
+    gap: 20px;
+
+    flex-wrap: wrap;
+
+    margin-top: 50px;
+
+}
+
+.passo {
+
+    flex: 1;
+
+    min-width: 180px;
+
+    text-align: center;
+
+}
+
+.circulo {
+
+    width: 90px;
+
+    height: 90px;
+
+    margin: auto;
+
+    border-radius: 50%;
+
+    background: #12396d;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    font-size: 42px;
+
+    box-shadow: 0 0 20px rgba(0, 180, 255, .35);
+
+}
+
+.passo h3 {
+
+    margin: 20px 0 10px;
+
+    color: #5fd0ff;
+
+}
+
+.passo p {
+
+    color: #ddd;
+
+    line-height: 1.6;
+
+}
+
+.seta {
+
+    font-size: 40px;
+
+    color: #00d4ff;
+
+    align-self: center;
+
+}
+
+/*=====================================================
+MATEMÁTICA
+=====================================================*/
+
+.formula {
+
+    display: flex;
+
+    justify-content: space-around;
+
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 40px;
+
+    margin-top: 50px;
+
+}
+
+.formula h1 {
+
+    font-size: 80px;
+
+    color: #ffd93d;
+
+    text-shadow:
+        0 0 20px rgba(255, 217, 61, .4);
+
+}
+
+.explicacaoFormula {
+
+    background: rgba(255, 255, 255, .08);
+
+    backdrop-filter: blur(12px);
+
+    padding: 30px;
+
+    border-radius: 20px;
+
+    min-width: 280px;
+
+}
+
+.explicacaoFormula p {
+
+    margin: 18px 0;
+
+    font-size: 20px;
+
+}
+
+.calculo {
+
+    margin-top: 50px;
+
+    background: rgba(255, 255, 255, .08);
+
+    backdrop-filter: blur(10px);
+
+    padding: 35px;
+
+    border-radius: 20px;
+
+    max-width: 700px;
+
+    margin-left: auto;
+
+    margin-right: auto;
+
+}
+
+.calculo h3 {
+
+    color: #5fd0ff;
+
+    margin-bottom: 25px;
+
+}
+
+.calculo p {
+
+    margin: 15px 0;
+
+    font-size: 20px;
+
+}
+
+.resultadoFormula {
+
+    font-size: 42px;
+
+    color: #3cff74;
+
+    font-weight: bold;
+
+    text-align: center;
+
+    margin-top: 30px;
+
+}
+
+/*=====================================================
+CURIOSIDADES
+=====================================================*/
+
+.cards {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(260px, 1fr));
+
+    gap: 30px;
+
+    margin-top: 50px;
+
+}
+
+.card {
+
+    background: rgba(255, 255, 255, .08);
+
+    backdrop-filter: blur(12px);
+
+    border-radius: 20px;
+
+    padding: 30px;
+
+    transition: .35s;
+
+    border: 1px solid rgba(255, 255, 255, .1);
+
+}
+
+.card:hover {
+
+    transform: translateY(-10px);
+
+    box-shadow:
+        0 0 25px rgba(0, 212, 255, .35);
+
+}
+
+/*=====================================================
+DESAFIO
+=====================================================*/
+
+.desafioBox {
+
+    max-width: 500px;
+
+    margin: 50px auto;
+
+    background: rgba(255, 255, 255, .08);
+
+    backdrop-filter: blur(12px);
+
+    border-radius: 25px;
+
+    padding: 40px;
+
+    text-align: center;
+
+}
+
+#visorCronometro {
+
+    font-size: 65px;
+
+    font-weight: bold;
+
+    color: #00ffff;
+
+    margin-bottom: 30px;
+
+}
+
+.botoesDesafio {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 20px;
+
+    flex-wrap: wrap;
+
+}
+
+.botoesDesafio button {
+
+    padding: 15px 35px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background: #00b7ff;
+
+    color: white;
+
+    font-size: 18px;
+
+    cursor: pointer;
+
+    transition: .3s;
+
+}
+
+.botoesDesafio button:hover {
+
+    background: #008cff;
+
+    transform: scale(1.08);
+
+}
+
+#resultadoDesafio {
+
+    margin-top: 30px;
+
+    color: #ffd93d;
+
+    min-height: 35px;
+
+}
+
+.card h3 {
+
+    color: #5fd0ff;
+
+    margin-bottom: 20px;
+
+}
+
+.card p {
+
+    line-height: 1.7;
+
+    color: #ddd;
+
+}
+
+/*=====================================================
+VOCÊ SABIA?
+=====================================================*/
+
+.caixaSabia {
+
+    max-width: 900px;
+
+    margin: 50px auto;
+
+    padding: 40px;
+
+    border-radius: 20px;
+
+    background: rgba(255, 255, 255, .08);
+
+    backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(255, 255, 255, .12);
+
+    box-shadow:
+        0 0 25px rgba(0, 180, 255, .25);
+
+}
+
+.caixaSabia h3 {
+
+    color: #5fd0ff;
+
+    margin-bottom: 25px;
+
+    text-align: center;
+
+}
+
+.caixaSabia p {
+
+    font-size: 20px;
+
+    line-height: 1.8;
+
+    color: #ddd;
+
+    margin: 18px 0;
+
+}
+
+.caixaSabia strong {
+
+    color: #ffd93d;
+
+}
+
+/*=====================================================
+RODAPÉ
+=====================================================*/
+
+footer {
+
+    margin-top: 80px;
+
+    padding: 50px;
+
+    background: #051224;
+
+    text-align: center;
+
+    border-top: 2px solid #12396d;
+
+}
+
+footer h3 {
+
+    color: #5fd0ff;
+
+    margin-bottom: 15px;
+
+}
+
+footer p {
+
+    color: #b9c8d8;
+
+    margin: 10px 0;
+
+    line-height: 1.6;
+
+}
+
+footer hr {
+
+    margin: 25px auto;
+
+    width: 250px;
+
+    border: 1px solid #12396d;
+
+}
+
+/*=====================================================
+EFEITOS GERAIS
+=====================================================*/
+
+button {
+
+    transition: .3s;
+
+}
+
+button:hover {
+
+    cursor: pointer;
+
+}
+
+input {
+
+    transition: .3s;
+
+}
+
+input:focus {
+
+    box-shadow:
+
+        0 0 18px rgba(0, 212, 255, .5);
+
+}
+
+.card,
+.caixaSabia,
+.desafioBox,
+.calculo,
+.painel {
+
+    transition: .35s;
+
+}
+
+.card:hover,
+.caixaSabia:hover,
+.desafioBox:hover,
+.calculo:hover,
+.painel:hover {
+
+    transform: translateY(-5px);
+
+    box-shadow:
+
+        0 0 30px rgba(0, 212, 255, .30);
+
+}
+
+/*=====================================================
+ANIMAÇÕES
+=====================================================*/
+
+@keyframes aparecer {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(40px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+
+}
+
+section {
+
+    animation: aparecer .8s ease;
+
+}
+
+/*=====================================================
+RESPONSIVO
+=====================================================*/
+
+@media(max-width:1000px) {
+
+    header {
+
+        flex-direction: column;
+
+        height: auto;
+
+        padding: 20px;
+
+    }
+
+    nav {
+
+        margin-top: 15px;
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+
+    }
+
+    .tituloPrincipal h2 {
+
+        font-size: 42px;
+
+    }
+
+    #terra {
+
+        font-size: 95px;
+
+    }
+
+    #satelite {
+
+        font-size: 55px;
+
+    }
+
+    #estadio,
+    #casa {
+
+        width: 140px;
+
+        font-size: 55px;
+
+    }
+
+    .formula {
+
+        flex-direction: column;
+
+    }
+
+    .linhaTempo {
+
+        flex-direction: column;
+
+        align-items: center;
+
+    }
+
+    .seta {
+
+        transform: rotate(90deg);
+
+    }
+
+}
+
+/*=====================================================
+EFEITOS DA TERRA
+=====================================================*/
+
+#terra {
+
+    filter: drop-shadow(0 0 30px rgba(0, 180, 255, .55));
+
+}
+
+#terra::after {
+
+    content: "";
+
+    position: absolute;
+
+    width: 170px;
+
+    height: 170px;
+
+    border-radius: 50%;
+
+    left: 50%;
+
+    top: 50%;
+
+    transform: translate(-50%, -50%);
+
+    background: rgba(0, 180, 255, .12);
+
+    filter: blur(25px);
+
+    z-index: -1;
+
+}
+
+/*=====================================================
+EFEITOS DO SATÉLITE
+=====================================================*/
+
+#satelite {
+
+    filter: drop-shadow(0 0 18px rgba(255, 255, 255, .8));
+
+}
+
+#satelite::before {
+
+    content: "";
+
+    position: absolute;
+
+    width: 110px;
+
+    height: 110px;
+
+    border-radius: 50%;
+
+    left: 50%;
+
+    top: 45%;
+
+    transform: translate(-50%, -50%);
+
+    background: rgba(255, 255, 255, .08);
+
+    filter: blur(18px);
+
+    z-index: -1;
+
+}
+
+/*=====================================================
+BRILHO DO PACOTE
+=====================================================*/
+
+.pacote {
+
+    position: relative;
+
+    overflow: hidden;
+
+}
+
+.pacote::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+
+    left: -120%;
+
+    width: 60%;
+
+    height: 100%;
+
+    background:
+
+        linear-gradient(90deg,
+
+            transparent,
+
+            rgba(255, 255, 255, .6),
+
+            transparent);
+
+    animation: brilhoPacote 2s linear infinite;
+
+}
+
+@keyframes brilhoPacote {
+
+    from {
+
+        left: -120%;
+
+    }
+
+    to {
+
+        left: 160%;
+
+    }
+
+}
+
+/*=====================================================
+STATUS DAS ETAPAS
+=====================================================*/
+
+.etapas div {
+
+    transition: .35s;
+
+    border-left: 5px solid transparent;
+
+}
+
+.etapas div.ativa {
+
+    background: #00b7ff;
+
+    color: #06142c;
+
+    font-weight: bold;
+
+    border-left: 5px solid #ffd93d;
+
+    box-shadow:
+
+        0 0 18px rgba(0, 212, 255, .55);
+
+}
+
+.etapas div.concluida {
+
+    background: #29c45a;
+
+    color: white;
+
+}
+
+/*=====================================================
+BARRA DE PROGRESSO
+=====================================================*/
+
+#progresso {
+
+    position: relative;
+
+    overflow: hidden;
+
+}
+
+#progresso::after {
+
+    content: "";
+
+    position: absolute;
+
+    width: 90px;
+
+    height: 100%;
+
+    right: -90px;
+
+    background:
+
+        linear-gradient(90deg,
+
+            transparent,
+
+            rgba(255, 255, 255, .7),
+
+            transparent);
+
+    animation: brilhoBarra 1.8s linear infinite;
+
+}
+
+@keyframes brilhoBarra {
+
+    from {
+
+        right: -90px;
+
+    }
+
+    to {
+
+        right: 110%;
+
+    }
+
+}
+
+/*=====================================================
+EFEITO DOS BOTÕES
+=====================================================*/
+
+button:active {
+
+    transform: scale(.96);
+
+}
+
+.controle button,
+.botoesDesafio button {
+
+    box-shadow:
+
+        0 0 15px rgba(0, 183, 255, .35);
+
+}
+
+.controle button:hover,
+.botoesDesafio button:hover {
+
+    box-shadow:
+
+        0 0 30px rgba(0, 183, 255, .7);
+
+}
+
+/*=====================================================
+SCROLLBAR
+=====================================================*/
+
+::-webkit-scrollbar {
+
+    width: 12px;
+
+}
+
+::-webkit-scrollbar-track {
+
+    background: #06142c;
+
+}
+
+::-webkit-scrollbar-thumb {
+
+    background: #1d5ba5;
+
+    border-radius: 20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover {
+
+    background: #00b7ff;
+
+}
+
+/*=====================================================
+EFEITO DE VIDRO
+=====================================================*/
+
+.painel,
+.resultado,
+.card,
+.calculo,
+.desafioBox,
+.caixaSabia {
+
+    background: rgba(255, 255, 255, .08);
+
+    backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(255, 255, 255, .12);
+
+}
+
+/*=====================================================
+TÍTULOS DOS PAINÉIS
+=====================================================*/
+
+.painel h2,
+.resultado h3,
+.calculo h3,
+.desafioBox h2,
+.caixaSabia h3 {
+
+    color: #5fd0ff;
+
+    text-align: center;
+
+    margin-bottom: 25px;
+
+}
+
+/*=====================================================
+TEXTOS
+=====================================================*/
+
+p {
+
+    line-height: 1.8;
+
+}
+
+strong {
+
+    color: #ffd93d;
+
+}
+
+/*=====================================================
+TRANSIÇÕES
+=====================================================*/
+
+* {
+
+    transition:
+
+        background .3s,
+
+        color .3s,
+
+        transform .3s,
+
+        box-shadow .3s;
+
+}
+
+/*=====================================================
+ÍCONE DO SATÉLITE
+=====================================================*/
+
+#satelite {
+
+    cursor: default;
+
+}
+
+#satelite:hover {
+
+    transform:
+
+        translateX(-50%) scale(1.08);
+
+}
+
+/*=====================================================
+RESULTADO DA MENSAGEM
+=====================================================*/
+
+#mensagemRecebida {
+
+    padding: 20px;
+
+    border-radius: 15px;
+
+    background: #12396d;
+
+    display: inline-block;
+
+    min-width: 300px;
+
+    box-shadow:
+
+        0 0 20px rgba(0, 212, 255, .25);
+
+}
+
+/*=====================================================
+ANIMAÇÃO DO RESULTADO
+=====================================================*/
+
+@keyframes aparecerMensagem {
+
+    from {
+
+        opacity: 0;
+
+        transform: scale(.8);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: scale(1);
+
+    }
+
+}
+
+#mensagemRecebida {
+
+    animation:
+
+        aparecerMensagem .5s ease;
+
+}
+
+/*=====================================================
+RESPONSIVO EXTRA
+=====================================================*/
+
+@media (max-width:700px) {
+
+    .tituloPrincipal h2{
+        font-size:32px;
+    }
+
+    .tituloPrincipal p{
+        font-size:18px;
+    }
+
+    #terra{
+        font-size:80px;
+    }
+
+    #satelite{
+        font-size:45px;
+    }
+
+    #estadio,
+    #casa{
+
+        width:120px;
+        padding:15px;
+
+    }
+
+    #estadio{
+
+        left:20px;
+        bottom:20px;
+
+    }
+
+    #casa{
+
+        right:20px;
+        bottom:20px;
+
+    }
+
+    .iconeLocal{
+
+        font-size:40px;
+
+    }
+
+    #estadio h3,
+    #casa h3{
+
+        font-size:18px;
+        margin:0;
+
+    }
+
+    #visorCronometro{
+        font-size:45px;
+    }
+
+    .formula h1{
+        font-size:55px;
+    }
+
+}
+/*=====================================================
+ESTRELAS EM MOVIMENTO
+=====================================================*/
+
+.fundoEstrelas::after {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background-image:
+        radial-gradient(#ffffff 1px, transparent 1px);
+
+    background-size: 120px 120px;
+
+    opacity: .15;
+
+    animation: movimentoEstrelas 80s linear infinite;
+
+}
+
+@keyframes movimentoEstrelas {
+
+    from {
+
+        transform: translateY(0);
+
+    }
+
+    to {
+
+        transform: translateY(120px);
+
+    }
+
+}
+
+/*=====================================================
+ATMOSFERA DA TERRA
+=====================================================*/
+
+#terra {
+
+    position: absolute;
+
+}
+
+#terra::before {
+
+    content: "";
+
+    position: absolute;
+
+    width: 180px;
+
+    height: 180px;
+
+    border-radius: 50%;
+
+    left: 50%;
+
+    top: 50%;
+
+    transform: translate(-50%, -50%);
+
+    background:
+
+        radial-gradient(rgba(0, 170, 255, .25),
+
+            transparent 70%);
+
+    animation: atmosfera 4s ease-in-out infinite;
+
+    z-index: -2;
+
+}
+
+@keyframes atmosfera {
+
+    0% {
+
+        transform: translate(-50%, -50%) scale(1);
+
+    }
+
+    50% {
+
+        transform: translate(-50%, -50%) scale(1.12);
+
+    }
+
+    100% {
+
+        transform: translate(-50%, -50%) scale(1);
+
+    }
+
+}
+
+/*=====================================================
+BRILHO DO SATÉLITE
+=====================================================*/
+
+#satelite {
+
+    animation:
+
+        flutuar 3s ease-in-out infinite,
+
+        brilhoSatelite 2s ease-in-out infinite;
+
+}
+
+@keyframes brilhoSatelite {
+
+    0% {
+
+        filter:
+
+            drop-shadow(0 0 10px white);
+
+    }
+
+    50% {
+
+        filter:
+
+            drop-shadow(0 0 25px #00d4ff);
+
+    }
+
+    100% {
+
+        filter:
+
+            drop-shadow(0 0 10px white);
+
+    }
+
+}
+
+/*=====================================================
+ANIMAÇÃO DO FEIXE
+=====================================================*/
+
+#sinal {
+
+    animation: piscarSinal .4s infinite;
+
+}
+
+@keyframes piscarSinal {
+
+    0% {
+
+        opacity: .2;
+
+    }
+
+    50% {
+
+        opacity: 1;
+
+    }
+
+    100% {
+
+        opacity: .2;
+
+    }
+
+}
+
+/*=====================================================
+BOTÕES
+=====================================================*/
+
+button {
+
+    font-weight: bold;
+
+    letter-spacing: 1px;
+
+}
+
+button:hover {
+
+    transform:
+
+        translateY(-3px);
+
+}
+
+/*=====================================================
+FINAL
+=====================================================*/
+
+html {
+
+    scroll-padding-top: 90px;
+
+}
+
+body {
+
+    min-height: 100vh;
+
+}
+
+img {
+
+    max-width: 100%;
+
+}
+
+.hidden {
+
+    display: none;
+
+}
+/*=========================================
+NEBULOSA
+=========================================*/
+
+.universo::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+
+    radial-gradient(circle at 20% 25%,rgba(0,180,255,.18),transparent 25%),
+
+    radial-gradient(circle at 80% 30%,rgba(130,0,255,.15),transparent 30%),
+
+    radial-gradient(circle at 50% 80%,rgba(255,255,255,.06),transparent 25%);
+
+    pointer-events:none;
+
+}
+.iconeLocal{
+
+    font-size:60px;
+
+}
